@@ -1,0 +1,17 @@
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+imbalanced-learn
+shap
+plotly
+streamlit
+joblib
+sqlalchemy
+psycopg2-binary
+jupyter
+kaggle
+statsmodels
