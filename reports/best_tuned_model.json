@@ -1,0 +1,21 @@
+{
+    "best_model": "Support Vector Machine",
+    "best_cv_recall": 0.9647058823529411,
+    "best_parameters": {
+        "classifier__C": "10",
+        "classifier__break_ties": "False",
+        "classifier__cache_size": "200",
+        "classifier__class_weight": "balanced",
+        "classifier__coef0": "0.0",
+        "classifier__decision_function_shape": "ovr",
+        "classifier__degree": "3",
+        "classifier__gamma": "scale",
+        "classifier__kernel": "rbf",
+        "classifier__max_iter": "-1",
+        "classifier__probability": "True",
+        "classifier__random_state": "42",
+        "classifier__shrinking": "True",
+        "classifier__tol": "0.001",
+        "classifier__verbose": "False"
+    }
+}

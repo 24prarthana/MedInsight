@@ -1,0 +1,17 @@
+[
+    "perimeter_worst",
+    "area_worst",
+    "radius_worst",
+    "concave points_mean",
+    "concave points_worst",
+    "perimeter_mean",
+    "radius_mean",
+    "concavity_mean",
+    "area_mean",
+    "concavity_worst",
+    "area_se",
+    "radius_se",
+    "compactness_mean",
+    "compactness_worst",
+    "texture_worst"
+]

@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1 Score,ROC AUC
+Tuned Support Vector Machine,0.9737,1.0,0.9286,0.963,0.9927

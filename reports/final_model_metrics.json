@@ -1,0 +1,8 @@
+{
+    "Model": "Tuned Support Vector Machine",
+    "Accuracy": 0.9737,
+    "Precision": 1.0,
+    "Recall": 0.9286,
+    "F1 Score": 0.963,
+    "ROC AUC": 0.9927
+}
