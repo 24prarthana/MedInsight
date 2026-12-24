@@ -1,0 +1,5 @@
+{
+    "model_name": "Logistic Regression",
+    "selection_metric": "5-fold CV recall",
+    "cv_recall": 0.9588235294117646
+}
